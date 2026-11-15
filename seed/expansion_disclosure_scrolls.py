@@ -1,7 +1,7 @@
 """
 Disclosure Scrolls — Entity expansion for Intel Console.
 
-Entities referenced in the Disclosure Scrolls (disclosure-scrolls.netlify.app)
+Entities referenced in the Disclosure Scrolls (qav2.github.io/disclosure-scrolls/)
 that were not already present in the Intel Console. These are persons,
 organizations, programs, facilities, and events mentioned across the 11-scroll
 documentary series.
