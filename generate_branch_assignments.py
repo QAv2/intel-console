@@ -175,6 +175,8 @@ NAME_OVERRIDES = {
     'Theosophical Society': 'consciousness',
     # created inside expansion_uap_pursue_2026 but institutional
     'Department of War': 'intelligence',
+    # spelling fix from Edwin Fuelner -> Edwin Feulner (expansion_bohemian_grove)
+    'Edwin Feulner': 'power',
 }
 
 # ============================================================

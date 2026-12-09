@@ -386,7 +386,7 @@ GEO_COORDS = {
     "Harlan Crow":               (32.7767, -96.7970, "inference"),   # Dallas TX
     "Steven Bechtel Sr":         (37.7749, -122.4194, "inference"),  # San Francisco
     "Brendan Bechtel":           (38.9544, -77.3490, "inference"),   # Reston VA (Bechtel)
-    "Edwin Fuelner":             (38.9034, -77.0148, "inference"),   # Heritage Foundation DC
+    "Edwin Feulner":             (38.9034, -77.0148, "inference"),   # Heritage Foundation DC
     "Norman Augustine":          (38.9920, -77.0798, "inference"),   # Bethesda MD (Lockheed)
     "Thomas Bowers":             (34.0259, -118.7798, "inference"),  # Malibu CA
     "Rosemary Vrablic":          (40.7128, -74.0060, "inference"),   # NYC (Deutsche Bank)

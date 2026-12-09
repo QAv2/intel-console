@@ -1,17 +1,17 @@
 entity_id,name,type,branch,ring,degree,source
-1,Jeffrey Epstein,person,exploitation,1,109,base_override
-2,Ghislaine Maxwell,person,exploitation,1,45,old_branch:inner_circle
+1,Jeffrey Epstein,person,exploitation,1,106,base_override
+2,Ghislaine Maxwell,person,exploitation,1,43,old_branch:inner_circle
 3,Robert Maxwell,person,intelligence,1,20,old_branch:intelligence
 4,Les Wexner,person,financial,1,20,old_branch:financial
 5,Ehud Barak,person,power,2,10,old_branch:political
-6,Peter Thiel,person,financial,1,15,old_branch:financial
+6,Peter Thiel,person,financial,1,14,old_branch:financial
 7,Alex Karp,person,financial,2,6,old_branch:financial
 8,William Barr,person,power,2,10,old_branch:political
 9,Donald Barr,person,intelligence,3,3,old_branch:intelligence
 10,William Casey,person,intelligence,1,10,old_branch:intelligence
 11,Roy Cohn,person,hidden_history,2,7,old_branch:organized_crime
 12,Robert Keith Gray,person,intelligence,2,4,old_branch:intelligence
-13,Craig Spence,person,exploitation,3,3,base_override
+13,Craig Spence,person,exploitation,2,3,base_override
 14,Edwin Wilson,person,intelligence,3,3,old_branch:intelligence
 15,Frank Terpil,person,intelligence,3,3,old_branch:intelligence
 16,J. Edgar Hoover,person,intelligence,1,9,old_branch:intelligence
@@ -20,7 +20,7 @@ entity_id,name,type,branch,ring,degree,source
 19,Kamal Adham,person,intelligence,2,7,old_branch:intelligence
 20,Agha Hasan Abedi,person,intelligence,3,3,old_branch:intelligence
 21,Clark Clifford,person,power,3,2,old_branch:legal
-22,Marc Rich,person,power,3,4,old_branch:legal
+22,Marc Rich,person,power,3,3,old_branch:legal
 23,Jackson Stephens,person,power,3,3,old_branch:legal
 24,Barry Seal,person,intelligence,2,7,old_branch:intelligence
 25,Bill Hamilton,person,intelligence,3,2,old_branch:intelligence
@@ -30,7 +30,7 @@ entity_id,name,type,branch,ring,degree,source
 29,John Poindexter,person,power,2,5,old_branch:political
 30,Leon Black,person,financial,1,9,old_branch:financial
 31,Hillary Clinton,person,power,3,3,old_branch:political
-32,Bill Clinton,person,power,1,39,old_branch:political
+32,Bill Clinton,person,power,1,37,old_branch:political
 33,Donald Trump,person,power,1,94,old_branch:political
 34,Fat Tony Salerno,person,hidden_history,2,8,old_branch:organized_crime
 35,Paul Castellano,person,hidden_history,1,9,old_branch:organized_crime
@@ -57,7 +57,7 @@ entity_id,name,type,branch,ring,degree,source
 56,JPMorgan Chase,organization,financial,1,14,old_branch:financial
 57,Deutsche Bank,organization,financial,1,17,old_branch:financial
 58,Bear Stearns,organization,financial,3,2,old_branch:financial
-59,Palantir Technologies,organization,intelligence,1,10,old_branch:intelligence
+59,Palantir Technologies,organization,intelligence,1,9,old_branch:intelligence
 60,In-Q-Tel,organization,intelligence,2,7,old_branch:intelligence
 61,Hill & Knowlton,organization,narrative,3,2,base_override
 62,Rose Law Firm,organization,power,2,5,old_branch:legal
@@ -80,7 +80,7 @@ entity_id,name,type,branch,ring,degree,source
 79,Genovese Crime Family,organization,hidden_history,3,3,old_branch:organized_crime
 80,Lucchese Crime Family,organization,hidden_history,3,2,old_branch:organized_crime
 81,Philadelphia Crime Family,organization,hidden_history,2,7,old_branch:organized_crime
-82,Murder Incorporated,organization,hidden_history,3,4,old_branch:organized_crime
+82,Murder Incorporated,organization,hidden_history,2,4,old_branch:organized_crime
 83,Scarf Inc,organization,hidden_history,3,2,old_branch:organized_crime
 84,S&A Concrete,organization,hidden_history,3,3,old_branch:organized_crime
 85,CIA,agency,intelligence,1,152,old_branch:intelligence
@@ -89,7 +89,7 @@ entity_id,name,type,branch,ring,degree,source
 88,Mossad,agency,intelligence,1,36,old_branch:intelligence
 89,DOJ,agency,power,1,31,old_branch:legal
 90,DARPA,agency,intelligence,2,7,old_branch:intelligence
-91,PROMIS,program,intelligence,1,14,old_branch:intelligence
+91,PROMIS,program,intelligence,1,13,old_branch:intelligence
 92,Main Core,program,intelligence,3,2,old_branch:intelligence
 93,Total Information Awareness,program,intelligence,2,4,old_branch:intelligence
 94,MKULTRA,program,intelligence,1,15,old_branch:intelligence
@@ -100,7 +100,7 @@ entity_id,name,type,branch,ring,degree,source
 99,BCCI Shutdown (1991),event,financial,3,2,base_override
 100,Epstein NPA (2007),event,exploitation,1,9,base_override
 101,Epstein Arrest (2019),event,exploitation,3,2,base_override
-102,Epstein Death (2019),event,exploitation,2,5,base_override
+102,Epstein Death (2019),event,exploitation,2,4,base_override
 103,Danny Casolaro Death (1991),event,intelligence,3,2,old_branch:intelligence
 104,Robert Maxwell Death (1991),event,intelligence,3,2,old_branch:intelligence
 105,Wexner House Oversight Deposition (2026),event,exploitation,3,3,base_override
@@ -119,10 +119,10 @@ entity_id,name,type,branch,ring,degree,source
 118,Berger Archives Theft (2003),event,power,3,2,old_branch:political
 119,Charles Bronfman,person,financial,2,7,old_branch:financial
 120,Edgar Bronfman Sr.,person,financial,2,4,old_branch:financial
-121,Ronald Lauder,person,financial,2,7,old_branch:financial
+121,Ronald Lauder,person,financial,2,6,old_branch:financial
 122,Michael Steinhardt,person,financial,2,6,old_branch:financial
-123,Glenn Dubin,person,financial,2,7,old_branch:financial
-124,Jes Staley,person,financial,2,8,old_branch:financial
+123,Glenn Dubin,person,financial,2,5,old_branch:financial
+124,Jes Staley,person,financial,2,7,old_branch:financial
 125,Steven Hoffenberg,person,financial,2,3,old_branch:financial
 126,Lynn Forester de Rothschild,person,financial,1,9,old_branch:financial
 127,Mort Zuckerman,person,financial,2,5,old_branch:financial
@@ -133,26 +133,26 @@ entity_id,name,type,branch,ring,degree,source
 132,Birthright Israel,organization,financial,3,2,old_branch:financial
 133,Colony Capital,organization,financial,3,2,old_branch:financial
 134,Harvey Weinstein,person,elite_social,1,14,old_branch:hollywood
-135,Jean-Luc Brunel,person,elite_social,1,16,old_branch:hollywood
+135,Jean-Luc Brunel,person,elite_social,1,15,old_branch:hollywood
 136,Kevin Spacey,person,elite_social,3,3,old_branch:hollywood
 137,Woody Allen,person,elite_social,3,3,old_branch:hollywood
 138,Naomi Campbell,person,elite_social,2,4,old_branch:hollywood
 139,Ari Emanuel,person,elite_social,3,1,old_branch:hollywood
 140,Les Moonves,person,elite_social,3,3,old_branch:hollywood
 141,Peggy Siegal,person,elite_social,2,6,old_branch:hollywood
-142,MC2 Model Management,organization,elite_social,1,7,old_branch:hollywood
+142,MC2 Model Management,organization,elite_social,2,6,old_branch:hollywood
 143,Black Cube,organization,elite_social,2,5,old_branch:hollywood
 144,Victoria's Secret,organization,elite_social,3,2,old_branch:hollywood
 145,Jean-Luc Brunel Death (2022),event,exploitation,3,3,old_branch:inner_circle
 146,Virginia Giuffre,person,exploitation,1,19,old_branch:inner_circle
-147,Maria Farmer,person,exploitation,1,9,old_branch:inner_circle
+147,Maria Farmer,person,exploitation,1,7,old_branch:inner_circle
 148,Courtney Wild,person,exploitation,2,4,old_branch:inner_circle
 149,Sarah Kellen,person,exploitation,1,7,old_branch:inner_circle
-150,Nadia Marcinkova,person,exploitation,2,6,old_branch:inner_circle
-151,Lesley Groff,person,exploitation,2,7,old_branch:inner_circle
+150,Nadia Marcinkova,person,exploitation,2,5,old_branch:inner_circle
+151,Lesley Groff,person,exploitation,2,6,old_branch:inner_circle
 152,Nicole Junkermann,person,exploitation,2,6,old_branch:inner_circle
-153,Eva Andersson-Dubin,person,exploitation,2,6,old_branch:inner_circle
-154,Celina Midelfart,person,exploitation,2,4,old_branch:inner_circle
+153,Eva Andersson-Dubin,person,exploitation,2,4,old_branch:inner_circle
+154,Celina Midelfart,person,exploitation,3,3,old_branch:inner_circle
 155,Dalton School,organization,exploitation,3,3,old_branch:inner_circle
 156,Zorro Ranch,facility,exploitation,2,5,old_branch:inner_circle
 157,9 East 71st Street,facility,exploitation,2,4,old_branch:inner_circle
@@ -204,20 +204,20 @@ entity_id,name,type,branch,ring,degree,source
 203,Dick Cheney,person,power,2,8,expansion:expansion_bohemian_grove
 204,Donald Rumsfeld,person,power,2,6,expansion:expansion_bohemian_grove
 205,Colin Powell,person,power,2,10,expansion:expansion_bohemian_grove
-206,Caspar Weinberger,person,power,2,7,expansion:expansion_bohemian_grove
+206,Caspar Weinberger,person,power,2,6,expansion:expansion_bohemian_grove
 207,George Shultz,person,power,3,4,expansion:expansion_bohemian_grove
 208,Edwin Meese,person,power,3,4,expansion:expansion_bohemian_grove
 209,Alan Greenspan,person,power,1,11,expansion:expansion_bohemian_grove
-210,Edwin Fuelner,person,power,2,7,expansion:expansion_bohemian_grove
+210,Edwin Feulner,person,power,2,7,expansion
 211,Joseph Coors Sr,person,power,3,4,expansion:expansion_bohemian_grove
 212,Charles Koch,person,power,3,2,expansion:expansion_bohemian_grove
 213,Harlan Crow,person,power,3,2,expansion:expansion_bohemian_grove
 214,Clarence Thomas,person,power,2,5,expansion:expansion_bohemian_grove
 215,David McCormick,person,power,2,7,expansion:expansion_bohemian_grove
-216,Steven Bechtel Sr,person,power,2,5,expansion:expansion_bohemian_grove
+216,Steven Bechtel Sr,person,power,3,4,expansion:expansion_bohemian_grove
 217,Brendan Bechtel,person,power,3,4,expansion:expansion_bohemian_grove
 218,Michael Bloomberg,person,power,3,2,expansion:expansion_bohemian_grove
-219,Bohemian Club,organization,power,1,26,expansion:expansion_bohemian_grove
+219,Bohemian Club,organization,power,1,25,expansion:expansion_bohemian_grove
 220,Heritage Foundation,organization,power,2,7,expansion:expansion_bohemian_grove
 221,Bechtel Corporation,organization,power,2,8,expansion:expansion_bohemian_grove
 222,Project 2025,event,power,3,3,expansion:expansion_bohemian_grove
@@ -255,7 +255,7 @@ entity_id,name,type,branch,ring,degree,source
 254,Ingo Swann,person,consciousness,1,9,expansion:expansion_consciousness
 255,Hal Puthoff,person,consciousness,1,12,expansion:expansion_consciousness
 256,Russell Targ,person,consciousness,1,8,expansion:expansion_consciousness
-257,Pat Price,person,consciousness,1,7,expansion:expansion_consciousness
+257,Pat Price,person,consciousness,2,6,expansion:expansion_consciousness
 258,Joseph McMoneagle,person,consciousness,1,10,expansion:expansion_consciousness
 259,Edwin May,person,consciousness,2,6,expansion:expansion_consciousness
 260,Dale Graff,person,consciousness,3,3,expansion:expansion_consciousness
@@ -264,7 +264,7 @@ entity_id,name,type,branch,ring,degree,source
 263,Robert Monroe,person,consciousness,3,3,expansion:expansion_consciousness
 264,SRI International,organization,consciousness,1,10,expansion:expansion_consciousness
 265,Monroe Institute,organization,consciousness,2,5,expansion:expansion_consciousness
-266,DIA,agency,consciousness,1,18,expansion:expansion_consciousness
+266,DIA,agency,consciousness,1,17,expansion:expansion_consciousness
 267,Project Stargate,program,consciousness,1,14,expansion:expansion_consciousness
 268,Gateway Process,program,consciousness,3,2,expansion:expansion_consciousness
 269,First Earth Battalion,program,consciousness,3,2,expansion:expansion_consciousness
@@ -495,12 +495,12 @@ entity_id,name,type,branch,ring,degree,source
 494,Sean Combs,person,exploitation,2,5,expansion:expansion_hollywood_predators
 495,Russell Simmons,person,exploitation,3,3,expansion:expansion_hollywood_predators
 496,R. Kelly,person,exploitation,3,2,expansion:expansion_hollywood_predators
-497,Islamic Revolutionary Guard Corps,agency,intelligence,1,12,expansion:expansion_iran_conflict
+497,Islamic Revolutionary Guard Corps,agency,intelligence,1,9,expansion:expansion_iran_conflict
 498,Quds Force,agency,intelligence,2,5,expansion:expansion_iran_conflict
 499,Ali Khamenei,person,intelligence,1,9,expansion:expansion_iran_conflict
 500,Ali Shamkhani,person,intelligence,2,4,expansion:expansion_iran_conflict
 501,Mohammad Pakpour,person,intelligence,2,6,expansion:expansion_iran_conflict
-502,Aziz Nasirzadeh,person,intelligence,2,8,expansion:expansion_iran_conflict
+502,Aziz Nasirzadeh,person,intelligence,3,2,expansion:expansion_iran_conflict
 503,Abdul Rahim Mousavi,person,intelligence,2,6,expansion:expansion_iran_conflict
 504,Masoud Pezeshkian,person,intelligence,3,1,expansion:expansion_iran_conflict
 505,CENTCOM,agency,intelligence,2,5,expansion:expansion_iran_conflict
@@ -518,7 +518,7 @@ entity_id,name,type,branch,ring,degree,source
 517,Hezbollah,organization,intelligence,3,3,expansion:expansion_iran_conflict
 518,Ansar Allah (Houthis),organization,intelligence,3,2,expansion:expansion_iran_conflict
 519,Atomic Energy Organization of Iran,agency,intelligence,3,2,expansion:expansion_iran_conflict
-520,Iranian Ministry of Intelligence,agency,intelligence,2,5,expansion:expansion_iran_conflict
+520,Iranian Ministry of Intelligence,agency,intelligence,3,2,expansion:expansion_iran_conflict
 521,Ari Ben-Menashe,person,intelligence,1,10,expansion:expansion_israel
 522,Jonathan Pollard,person,intelligence,2,8,expansion:expansion_israel
 523,LAKAM,agency,intelligence,2,8,expansion:expansion_israel
@@ -587,7 +587,7 @@ entity_id,name,type,branch,ring,degree,source
 586,Tavistock Institute,organization,narrative,3,2,expansion:expansion_media
 587,Atlantic Council,organization,narrative,3,3,expansion:expansion_media
 588,Operation Mockingbird,program,intelligence,2,8,entity_override
-589,PRISM,program,intelligence,3,4,entity_override
+589,PRISM,program,intelligence,2,4,entity_override
 590,Telecommunications Act of 1996,legislation,narrative,2,6,expansion:expansion_media
 591,Smith-Mundt Modernization Act,legislation,narrative,3,2,expansion:expansion_media
 592,Pentagon Military Analyst Program,program,narrative,2,4,expansion:expansion_media
@@ -602,7 +602,7 @@ entity_id,name,type,branch,ring,degree,source
 601,L3Harris Technologies,organization,resource,3,2,expansion:expansion_mic
 602,Booz Allen Hamilton,organization,resource,2,4,expansion:expansion_mic
 603,Halliburton,organization,resource,2,3,expansion:expansion_mic
-604,Blackwater,organization,intelligence,3,4,entity_override
+604,Blackwater,organization,intelligence,2,4,entity_override
 605,DynCorp,organization,exploitation,3,3,entity_override
 606,Erik Prince,person,intelligence,2,5,entity_override
 607,Dwight D. Eisenhower,person,resource,1,7,expansion:expansion_mic
@@ -641,7 +641,7 @@ entity_id,name,type,branch,ring,degree,source
 640,Black Hat 2019 Crown Sterling Incident,event,narrative,3,1,expansion:expansion_new_age_psyops
 641,Marc Dutroux,person,exploitation,3,2,expansion:expansion_pedophile_networks
 642,Keith Raniere,person,exploitation,3,2,expansion:expansion_pedophile_networks
-643,Peter Scully,person,exploitation,2,4,expansion:expansion_pedophile_networks
+643,Peter Scully,person,exploitation,3,1,expansion:expansion_pedophile_networks
 644,Cardinal Bernard Law,person,exploitation,3,3,expansion:expansion_pedophile_networks
 645,Leon Brittan,person,exploitation,3,3,expansion:expansion_pedophile_networks
 646,Cyril Smith,person,exploitation,3,3,expansion:expansion_pedophile_networks
@@ -664,7 +664,7 @@ entity_id,name,type,branch,ring,degree,source
 663,L. Ron Hubbard,person,hidden_history,2,8,expansion:expansion_ritual_occult
 664,Anton LaVey,person,hidden_history,3,4,expansion:expansion_ritual_occult
 665,Larry King,person,hidden_history,3,3,expansion:expansion_ritual_occult
-666,Paul Bonacci,person,hidden_history,2,5,expansion:expansion_ritual_occult
+666,Paul Bonacci,person,hidden_history,3,4,expansion:expansion_ritual_occult
 667,John DeCamp,person,hidden_history,3,3,expansion:expansion_ritual_occult
 668,Ordo Templi Orientis,organization,hidden_history,3,3,expansion:expansion_ritual_occult
 669,Temple of Set,organization,hidden_history,3,2,expansion:expansion_ritual_occult
@@ -672,7 +672,7 @@ entity_id,name,type,branch,ring,degree,source
 671,Thule Society,organization,hidden_history,3,2,expansion:expansion_ritual_occult
 672,Process Church of the Final Judgment,organization,hidden_history,3,2,expansion:expansion_ritual_occult
 673,The Finders,organization,hidden_history,3,3,expansion:expansion_ritual_occult
-674,Presidio Abuse Case,event,hidden_history,3,4,expansion:expansion_ritual_occult
+674,Presidio Abuse Case,event,hidden_history,3,3,expansion:expansion_ritual_occult
 675,Franklin Cover-Up,event,hidden_history,2,6,expansion:expansion_ritual_occult
 676,Operation Snow White,event,hidden_history,3,4,expansion:expansion_ritual_occult
 677,Babalon Working,event,hidden_history,3,2,expansion:expansion_ritual_occult
@@ -684,7 +684,7 @@ entity_id,name,type,branch,ring,degree,source
 683,Prince Bandar bin Sultan,person,elite_social,1,12,expansion:expansion_saudi
 684,Prince Turki al-Faisal,person,intelligence,2,6,entity_override
 685,Saudi GID,agency,intelligence,1,11,entity_override
-686,Mohammed bin Salman,person,elite_social,2,7,expansion:expansion_saudi
+686,Mohammed bin Salman,person,elite_social,1,7,expansion:expansion_saudi
 687,Jamal Khashoggi,person,narrative,2,5,entity_override
 688,Al-Waleed bin Talal,person,elite_social,2,4,expansion:expansion_saudi
 689,Kingdom Holding,organization,financial,3,2,entity_override
@@ -765,7 +765,7 @@ entity_id,name,type,branch,ring,degree,source
 764,Christic Institute,organization,consciousness,3,2,expansion:expansion_uap_disclosure
 765,Disclosure Project,organization,consciousness,3,3,expansion:expansion_uap_disclosure
 766,Americans for Safe Aerospace,organization,consciousness,3,2,expansion:expansion_uap_disclosure
-767,AATIP,program,consciousness,2,7,expansion:expansion_uap_disclosure
+767,AATIP,program,consciousness,1,7,expansion:expansion_uap_disclosure
 768,Project Blue Book,program,consciousness,2,5,expansion:expansion_uap_disclosure
 769,UAP Task Force,program,consciousness,2,5,expansion:expansion_uap_disclosure
 770,UAP Disclosure Act,legislation,consciousness,1,8,expansion:expansion_uap_disclosure
@@ -789,7 +789,7 @@ entity_id,name,type,branch,ring,degree,source
 788,Roswell Incident,event,consciousness,2,4,expansion:expansion_disclosure_scrolls
 789,Peter Mandelson,person,power,2,8,entity_override
 790,MI5,agency,intelligence,2,6,entity_override
-791,MI6,agency,intelligence,1,11,entity_override
+791,MI6,agency,intelligence,1,10,entity_override
 792,Jimmy Savile,person,exploitation,2,6,entity_override
 793,Sarah Ferguson,person,elite_social,2,6,expansion:expansion_uk
 794,Metropolitan Police,agency,power,1,11,entity_override
@@ -872,9 +872,9 @@ entity_id,name,type,branch,ring,degree,source
 871,Fritz ter Meer,person,health,3,2,expansion:expansion_disclosure_scrolls
 872,Kermit Roosevelt Jr.,person,intelligence,3,2,expansion:expansion_disclosure_scrolls
 873,John Perkins,person,resource,3,1,expansion:expansion_disclosure_scrolls
-874,Muammar Gaddafi,person,resource,2,4,expansion:expansion_disclosure_scrolls
+874,Muammar Gaddafi,person,resource,2,3,expansion:expansion_disclosure_scrolls
 875,Hugo Chávez,person,resource,2,3,expansion:expansion_disclosure_scrolls
-876,Nicolas Sarkozy,person,power,3,4,expansion:expansion_disclosure_scrolls
+876,Nicolas Sarkozy,person,power,3,3,expansion:expansion_disclosure_scrolls
 877,Bernard J. Eastlund,person,resource,3,2,expansion:expansion_disclosure_scrolls
 878,Alan Robock,person,resource,3,1,expansion:expansion_disclosure_scrolls
 879,David Keith,person,resource,1,6,expansion:expansion_disclosure_scrolls
@@ -932,7 +932,7 @@ entity_id,name,type,branch,ring,degree,source
 932,Marco Rubio,person,power,2,5,expansion:expansion_uplift_2026_power
 933,Pete Hegseth,person,consciousness,2,6,expansion:expansion_uap_pursue_2026
 934,Pam Bondi,person,power,3,4,expansion:expansion_uplift_2026_power
-935,Elon Musk,person,power,3,5,expansion:expansion_uplift_2026_power
+935,Elon Musk,person,power,2,5,expansion:expansion_uplift_2026_power
 936,DOGE,program,power,3,1,expansion:expansion_uplift_2026_power
 937,Steve Witkoff,person,power,3,4,expansion:expansion_uplift_2026_power
 938,Howard Lutnick,person,power,3,2,expansion:expansion_uplift_2026_power
@@ -947,7 +947,7 @@ entity_id,name,type,branch,ring,degree,source
 947,Epstein Files Transparency Act,legislation,exploitation,2,5,expansion:expansion_uplift_2026_exploitation
 948,Todd Blanche,person,exploitation,2,6,expansion:expansion_uplift_2026_exploitation
 949,DOJ Epstein File Releases (2025-2026),event,exploitation,1,19,expansion:expansion_uplift_2026_exploitation
-950,Prince Andrew Arrest (2026),event,exploitation,3,4,expansion:expansion_uplift_2026_exploitation
+950,Prince Andrew Arrest (2026),event,exploitation,2,4,expansion:expansion_uplift_2026_exploitation
 951,Combs Trial (2025),event,exploitation,3,2,expansion:expansion_uplift_2026_exploitation
 952,Maxwell House Oversight Deposition (2026),event,exploitation,3,3,expansion:expansion_uplift_2026_exploitation
 953,Kathryn Ruemmler,person,exploitation,3,3,expansion:expansion_uplift_2026_exploitation
